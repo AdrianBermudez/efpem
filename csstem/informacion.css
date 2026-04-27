@@ -1,0 +1,38 @@
+.c1{
+    background-color:cornflowerblue;
+    color: white;
+    height: 200px
+}
+.c2{
+    background-color: rgb(100, 89, 89);
+    color: white;
+    height: 200px
+}
+.c3{
+    background-color: rgb(173, 154, 154);
+    color: white;
+    height: 200px
+}
+.all{
+  margin-left: 20px;
+  margin-right: 20px
+}
+.in{
+    text-align: center;
+}
+.spanf{
+    text-align: end;
+}
+footer{
+     background-color: hsl(0, 100%, 27%);
+  color: white;
+  text-align: center;
+
+}
+.btn{
+    background-color: hsl(0, 100%, 27%);
+  color: white;
+}
+.fecha{
+    justify-content: flex-end;
+}
